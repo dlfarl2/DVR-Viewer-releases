@@ -1,0 +1,46 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Sun, 13 Dec 2026 20:21:16 +0000
+Label: DVR Viewer
+Origin: DVR Viewer
+Suite: stable
+MD5Sum:
+ d41d8cd98f00b204e9800998ecf8427e                0 main/binary-amd64/Packages
+ 04e8e2af3e447d7cb672c0c03f08667c               29 main/binary-amd64/Packages.gz
+ d41d8cd98f00b204e9800998ecf8427e                0 main/binary-arm64/Packages
+ 04e8e2af3e447d7cb672c0c03f08667c               29 main/binary-arm64/Packages.gz
+SHA1:
+ da39a3ee5e6b4b0d3255bfef95601890afd80709                0 main/binary-amd64/Packages
+ 0f0a6e7effde2426acba29d89e9e8a4e55b2ff5f               29 main/binary-amd64/Packages.gz
+ da39a3ee5e6b4b0d3255bfef95601890afd80709                0 main/binary-arm64/Packages
+ 0f0a6e7effde2426acba29d89e9e8a4e55b2ff5f               29 main/binary-arm64/Packages.gz
+SHA256:
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855                0 main/binary-amd64/Packages
+ 2b7777177c0bb4b6152696ffd5cfd92046340c13e05729537dbc327c8b63d42a               29 main/binary-amd64/Packages.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855                0 main/binary-arm64/Packages
+ 2b7777177c0bb4b6152696ffd5cfd92046340c13e05729537dbc327c8b63d42a               29 main/binary-arm64/Packages.gz
+SHA512:
+ cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e                0 main/binary-amd64/Packages
+ 5203a41824d0cd0d835548ea8c8f321086002bcf2d54a9ca479e1bd6dbbf63f3b5adbdb380199dcb111ce9631582736b6c3c698c4e6cce17f2d300529db726be               29 main/binary-amd64/Packages.gz
+ cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e                0 main/binary-arm64/Packages
+ 5203a41824d0cd0d835548ea8c8f321086002bcf2d54a9ca479e1bd6dbbf63f3b5adbdb380199dcb111ce9631582736b6c3c698c4e6cce17f2d300529db726be               29 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEE/2KvNpH5cuPoszleZfGSkU428fcFAmse/jwACgkQZfGSkU42
+8ffA3hAAkm9UQINSRBqhdHEQybBLkcIbF5f7sABSAuCp2JzXnbdLNuFDqaZf927w
+xzXqhIfsx9ogl1L+mfmvWXAHL1k2u/yT6uFPBweYtI5IWbGvSpMD+l+U4rNmxezm
+JCruvjqDlZc8RtvgRlEsJo1SGxrO571WaRDrA02Ic3W/uJ9yzal1ofj6hALytqg6
+JYPu6baa+lbDeEoh+f5ktYPl2wRWztLBgzpR3JLysH7T2j0KKZ5By0TESocEI9uA
+hAI57ujBxCtiMaGvG1TXQu7/UHnl2etxC1RuG2afA7t794d8PyqBKXi+kDcMw5/0
+4WAEVhYU06cr+viD4k7eN1lZ/nODL6GJnVuHPJuYq8gcW3DihE/aIwCFZHc6cE0D
+9JjrjUabXlLXK3+G0CTPjWLI5/tU6tOYpaQKzaYiMh8ANmLIOfDRuiDOVzxwU4i0
+ktnyVy+AF7/Rq/2Gh4fsVZzp+W2FrUdTkSui2D7p70eAtS2swCgEpRi+BHNrGRmf
+mzjRXDrCY/zvf7O18qTAN+dsxujMqlXnDn4zcCTDlr8QRbXkGgUkLTld8M7m31et
+YAb9frjpiDMHeYSRj+CWqaJOerhywiv92OYYbMFfPTZTHl/EUZRT3yzuVbPU0p+4
+dcStnKafIOiUVBV2OgQFF8iamFc5uRgC7KPt/INadCIPdskhANY=
+=oEfy
+-----END PGP SIGNATURE-----

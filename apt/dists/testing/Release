@@ -1,0 +1,27 @@
+Architectures: amd64 arm64
+Codename: testing
+Components: main
+Date: Sun, 13 Dec 2026 20:21:16 +0000
+Label: DVR Viewer
+Origin: DVR Viewer
+Suite: testing
+MD5Sum:
+ 79b46b7cc42090316a1ca304f7c229ab              917 main/binary-amd64/Packages
+ e6b427ca4de49a622acee67125ff2a84              618 main/binary-amd64/Packages.gz
+ bd37b8a08c876c80dd5339126d0dfcf1              917 main/binary-arm64/Packages
+ fa2c561e76fd6a64212bb3c7e44abc0e              617 main/binary-arm64/Packages.gz
+SHA1:
+ 81384cfc9c04dbc0cb1da6b99ef83ceb517764ca              917 main/binary-amd64/Packages
+ 1027f5a437ea06ddae0636b32cdea7a76aea35b8              618 main/binary-amd64/Packages.gz
+ 7930deff0ed06f25301b1771e5e0fdfa28f7318d              917 main/binary-arm64/Packages
+ 537e3d0f9cc33a39e52487189adddca96290f361              617 main/binary-arm64/Packages.gz
+SHA256:
+ 2c5a381925b8bcd442f4283ad816d1a0a466a665c3047a1de28ecbb7c4e29a69              917 main/binary-amd64/Packages
+ fd971a986f735dac3cd8574d4aad21e34d47bc90f2929a639d7ecd3912f0a2c2              618 main/binary-amd64/Packages.gz
+ 755ce0b6113d0d6ea07a2c8a55e5e167fcefd453e84f6c09a0e98bf0f2b55927              917 main/binary-arm64/Packages
+ 5961a3bb1ec0fa67ae157c0b0cbdac3ea0f58efb26a8a1df3ba56f4da6e79554              617 main/binary-arm64/Packages.gz
+SHA512:
+ be6db6fe84fb366d5a2e6c108e2265754a101fc5d6271f0b442667f5d91bdcf1f65d23978205fa84ca40fa8663ec2257716e8236632afec87fbaec0ddcf58034              917 main/binary-amd64/Packages
+ 0d9ae9686d68c5c3e5c3fff4a3a47b47bdc3aed8c69ee001d1aa7800da535d5bd6c33ed2da3f933672c8edb5c4713ff0a98f7086fded548d79af990f57d30363              618 main/binary-amd64/Packages.gz
+ 36324057ac5faba0d07438f95ac292c3e746d4ad0303b819beae44214f3cc57053d0d7659e6b339c78976c8d9ee21f1d10dd5782108f0a0ed992031704c277dc              917 main/binary-arm64/Packages
+ cc67c09d199a53e6a21c7edc87b487d85a4e838bd048ff544fad9d7f793f7e12bb6c632ed7aa33ee800333d3c299d3059147027a23d35d95bb1d3e08fd786953              617 main/binary-arm64/Packages.gz
