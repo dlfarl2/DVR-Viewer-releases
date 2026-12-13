@@ -1,0 +1,330 @@
+# DVR Viewer
+
+DVR Viewer plays the recordings on the SD card of a **Teswell vehicle DVR** (mobile DVR /
+MDVR) on a Mac, Windows PC, Linux computer or Android phone, without the manufacturer's
+Windows-only player. Insert the card, pick a day and time, and watch each camera on its
+own or all of them side by side, with sound and the vehicle's route on a map. Clips can be
+exported as ordinary video files.
+
+**DVR Viewer only reads the card. Nothing on the card is ever changed.**
+
+> DVR Viewer is an independent project. It isn't made, endorsed or supported by Teswell.
+
+## Contents
+
+- [What it does](#what-it-does)
+- [Which cards work](#which-cards-work)
+- [Download](#download)
+- [Installing](#installing): [Mac](#mac) · [Windows](#windows) · [Linux](#linux) · [Android](#android)
+- [Using DVR Viewer](#using-dvr-viewer)
+- [Exporting video](#exporting-video)
+- [Updates](#updates)
+- [Privacy](#privacy)
+- [Troubleshooting](#troubleshooting)
+- [Reporting a problem](#reporting-a-problem)
+- [Credits](#credits)
+
+## What it does
+
+- Lists the recordings on the card by day and time, newest first, with their length.
+- Plays each camera on its own, or all cameras side by side in sync, with the recorded
+  date and time on screen.
+- Plays the sound recorded by the DVR's microphone.
+- Seek bar, previous/next recording, automatic continue to the next recording, full screen.
+- **GPS map:** the route of each recording, with an arrow that follows playback and the
+  speed shown on the video. Click the route to jump to that moment. Street map, satellite,
+  satellite with roads and names, or US aerial photos.
+- **DVR clock correction:** DVRs often record in UTC or have a clock that's a little off.
+  DVR Viewer can show the times in your own time zone and correct the offset.
+- **Export:**
+  - a clip, from any start to any end time, as a video file per camera;
+  - several clips joined into one video, with chapter markers;
+  - all cameras in **one video** in a grid, optionally with the date, time and speed and
+    the map burned into the picture.
+- Opens **card images** (a copy of a card saved as a file) as well as the card itself.
+
+## Which cards work
+
+DVR Viewer reads cards written by Teswell MDVRs that store video in Teswell's own format.
+On a computer, such a card shows a small FAT32 partition (often called "NO NAME") and the
+rest of the card appears empty or unallocated. The recordings are stored in that area.
+Cards with up to 4 cameras (H.264 video), sound and GPS are supported.
+
+If your card isn't recognized, please [report it](#reporting-a-problem).
+
+> ⚠️ When you insert the card, your computer may offer to **format**, **initialize** or
+> **repair** it. Always choose **Cancel / Ignore**. Formatting erases the recordings.
+
+## Download
+
+Download from the [Releases](../../releases) page. Take the newest release that isn't
+marked *Pre-release*, unless you want to try a test version:
+
+| Computer | File |
+|---|---|
+| Mac (Apple Silicon or Intel, macOS 11 or newer) | `DVR-Viewer-<version>-mac.dmg` |
+| Windows 10 or 11 (64-bit) | `DVR-Viewer-<version>-windows-setup.exe` |
+| Ubuntu, Debian, Linux Mint, Pop!_OS | `dvr-viewer_<version>_amd64.deb` (Intel/AMD) or `_arm64.deb` (ARM) |
+| Fedora | `dvr-viewer-<version>.x86_64.rpm` (Intel/AMD) or `.aarch64.rpm` (ARM) |
+| Android 10 or newer | `DVR-Viewer-<version>-android.apk` |
+
+Version numbers: `1.2.0` is a release. `1.2.0-alpha.1`, `-beta.1` and `-rc.1` are test
+versions of what will become 1.2.0 (alpha = early, beta = mostly finished, rc = release
+candidate). Test versions are marked *Pre-release*.
+
+## Installing
+
+### Mac
+
+1. Open the `.dmg` file and drag **DVR Viewer** onto the **Applications** folder.
+2. Open DVR Viewer from Applications. DVR Viewer isn't signed by Apple, so the first time,
+   macOS says it can't check it for malicious software. Click **Done**.
+3. Open **System Settings → Privacy & Security**, scroll down to the message about
+   DVR Viewer, click **Open Anyway** and enter your password.
+
+From then on it opens normally.
+
+### Windows
+
+1. Run the `-setup.exe` file. DVR Viewer isn't signed by Microsoft, so Windows SmartScreen
+   may say *"Windows protected your PC"*: click **More info**, then **Run anyway**.
+2. Follow the installer. It adds DVR Viewer to the Start menu (and, if you like, the
+   desktop). Uninstall it from **Settings → Apps**.
+
+DVR Viewer uses Microsoft Edge WebView2, which is part of Windows 11 and up-to-date
+Windows 10. If it's missing, the installer offers Microsoft's download page.
+
+### Linux
+
+**Ubuntu, Debian, Linux Mint, Pop!_OS** (Ubuntu 22.04 / Debian 12 or newer):
+
+```sh
+sudo apt install ./dvr-viewer_<version>_amd64.deb
+```
+
+**Fedora** (36 or newer):
+
+```sh
+sudo dnf install ./dvr-viewer-<version>.x86_64.rpm
+```
+
+Then start DVR Viewer from the applications menu. Installing the package also adds the
+DVR Viewer package repository, so later versions arrive with your normal system updates
+(see [Updates](#updates)).
+
+### Android
+
+DVR Viewer for Android reads the card through a **USB card reader** connected to the
+phone's USB-C port (directly or through a USB-C hub). The phone's own microSD slot, if any,
+can't be used: Android doesn't let apps read a card's raw contents there.
+
+1. Download the `.apk` file on the phone and open it.
+2. Android asks to allow installing apps from your browser or file manager: allow it,
+   then tap **Install**.
+3. Connect the card reader with the card in it. Android asks whether DVR Viewer may use
+   the USB device: tap **OK**.
+
+Exported videos are saved in **Downloads → DVR Viewer**.
+
+## Using DVR Viewer
+
+### Opening the card
+
+Insert the card (in the computer's card slot or a USB card reader) and press
+**Search for SD card**. Reading a card's raw contents needs administrator permission, so
+the computer asks first:
+
+- **Mac:** a password dialog. Enter your Mac password.
+- **Windows:** *"Do you want to allow this app to make changes to your device?"* Choose
+  **Yes**. Because DVR Viewer isn't signed, the prompt shows *Unknown publisher*.
+- **Linux:** your desktop's password prompt.
+
+The permission is only used to open the card for reading.
+
+To open a **card image** instead, use **Open card image file…** in the same dialog
+(**File → Open SD Card / Image…**, or Ctrl+O / ⌘O).
+
+### Watching
+
+- Pick a day in the list on the left, then a recording. Recordings marked *no data* were
+  listed by the DVR but have since been overwritten.
+- **Camera 1–4** show one camera; **All** shows all cameras side by side. Click a camera's
+  label to switch to it alone at the same moment.
+- **Settings → Cameras to show** hides cameras that aren't connected.
+- Full screen: the ⛶ button, double-click the video, or F.
+- Keys: Space play/pause · ←/→ back/forward 10 s · ↑/↓ previous/next recording ·
+  1–4 camera · A all cameras · M sound · F full screen · G map · I/O mark start/end ·
+  S add to selection · E export.
+
+### The map
+
+**Map** (or G) shows the recording's route, with an arrow at the vehicle's position that
+follows playback. The speed appears next to the time on the video. **Open in Google Maps**
+shows the current spot there.
+
+The layer button at the top right of the map (or **Settings → Map**) switches between:
+
+- **Street map** (OpenStreetMap)
+- **Satellite** (Esri World Imagery, worldwide)
+- **Satellite with roads and names** (Esri)
+- **Aerial photos** (USGS, United States only)
+- **Custom** tile address, for another map service
+
+The map background needs an internet connection; without one, the route is drawn on a
+plain background. Everything else works offline. **Settings** also switches speeds between
+mph and km/h.
+
+### Correcting the DVR's clock
+
+Times are shown as the DVR's clock recorded them. Many DVRs keep their clock in UTC
+(universal time), and some drift. In **Settings → DVR clock**:
+
+- Tick **The DVR's clock is set to UTC** to show times in your computer's time zone
+  (daylight saving time is handled automatically).
+- Add an adjustment (+/− hours, minutes, seconds) if the clock is also off. Or let
+  DVR Viewer work it out: open a recording, and when you know the real time at that moment
+  (for example from a clock visible in the video), type it in and press **Set**.
+
+The corrected times are used everywhere: the recording list, the clock on the video, the
+map, exports and exported file names.
+
+## Exporting video
+
+### A clip
+
+1. While watching, press **Mark start** (I) and **Mark end** (O) at the moments you want,
+   then **Export clip…** (E). Without marks, the whole recording is used. You can also type
+   the start and end times in the dialog. A clip can run across several recordings, up to
+   4 hours.
+2. Tick the cameras you want. Each camera becomes its own file.
+3. **Include audio** adds the DVR's microphone sound to each file.
+4. Choose the file type and press **Export**. When it's done, a Save dialog asks where to
+   put the file (a folder picker when there are several files).
+
+The video is copied exactly as recorded (no quality loss), so a normal export is quick.
+
+### Several clips joined into one video
+
+1. Click **Select** above the recording list (or Ctrl/⌘-click a recording) and tick the
+   recordings you want. Shift-click selects a range; the box next to a day selects the
+   whole day.
+2. To add just part of a recording: while it plays, **Mark start** / **Mark end**, then
+   **+ Add to selection** (S).
+3. Press **Export…** in the bar under the list. The dialog lists the clips in time order;
+   remove any you don't want with ×. **Add a chapter marker for each clip** lets QuickTime
+   and VLC jump between them.
+
+Clips are joined in time order, up to 4 hours in total, with sound and picture in step at
+every join.
+
+### All cameras in one video
+
+Tick **Combine the chosen cameras into one video** to get one `.mp4` with the cameras in a
+grid, in sync. Options:
+
+- **Show the date/time and speed in the picture** (using your clock correction and mph/km/h
+  setting).
+- **Include the map**: the route and moving arrow as one cell of the grid, using the map
+  layer you chose.
+
+This re-encodes the video, so it takes longer than a normal export.
+
+### File types and ffmpeg
+
+- **.mov** (QuickTime) is always available. It plays in QuickTime Player, VLC and Windows'
+  Media Player, and opens in iMovie, Final Cut, Premiere, DaVinci Resolve and others.
+- **.mp4**, **chapter markers** and **all cameras in one video** need the free
+  [ffmpeg](https://ffmpeg.org) tool. Install it, then restart DVR Viewer:
+  - **Mac:** with [Homebrew](https://brew.sh): `brew install ffmpeg`
+  - **Windows:** in PowerShell or Command Prompt: `winget install --id Gyan.FFmpeg -e`
+  - **Linux:** `sudo apt install ffmpeg` (Ubuntu, Debian, Mint) or `sudo dnf install ffmpeg`
+    (Fedora, with [RPM Fusion](https://rpmfusion.org) enabled)
+  - **Android:** not needed; the phone app exports .mov files.
+
+### Making a card image (optional)
+
+A card image is a copy of the whole card in a file, for keeping recordings after the card
+goes back in the DVR, or for viewing them on a computer without a card reader. It takes as
+much disk space as the card's size.
+
+- **Mac:** find the card's disk number with `diskutil list` (for example `disk4`), then:
+  ```sh
+  sudo dd if=/dev/rdisk4 of=$HOME/dvr-card.img bs=4m status=progress
+  ```
+- **Linux:** find the card with `lsblk` (for example `/dev/sdb` or `/dev/mmcblk0`), then:
+  ```sh
+  sudo dd if=/dev/sdb of=$HOME/dvr-card.img bs=4M status=progress
+  ```
+- **Windows:** use a disk imaging tool that copies the whole device, such as
+  [Win32 Disk Imager](https://sourceforge.net/projects/win32diskimager/) (**Read**, with
+  *Read Only Allocated Partitions* turned off).
+
+Double-check the disk name: `dd` copies from `if=` to `of=`, so mixing them up overwrites the
+card. Open the image with **Open card image file…**.
+
+## Updates
+
+DVR Viewer checks for a newer version when it starts and once a day. If there is one, a
+banner offers to install it (**Install**, **Later** or **Skip this version**). Updates are
+downloaded from this page and checked against DVR Viewer's signature before installing.
+
+- **Settings → Updates** turns automatic checking off, checks now, or includes test
+  (pre-release) versions.
+- **Linux:** updates also arrive through your system's normal updates (Software Updater,
+  GNOME Software, `sudo apt upgrade` / `sudo dnf upgrade`). Packages of test versions
+  follow the test channel; to switch, change `stable` / `testing` in
+  `/etc/apt/sources.list.d/dvr-viewer.sources` or `/etc/yum.repos.d/dvr-viewer.repo`.
+- **Android:** the banner's **Download** button opens this page; install the new `.apk`
+  over the old one.
+
+## Privacy
+
+DVR Viewer runs entirely on your device. It doesn't collect, upload or share your
+recordings or anything else. It connects to the internet only to:
+
+- load map backgrounds from the map service you chose (OpenStreetMap, Esri or USGS);
+- check this page for updates (if turned on).
+
+The viewer inside the app is only reachable from your own computer.
+
+## Troubleshooting
+
+- **The card isn't found:** make sure it's fully inserted and shows up in Finder / File
+  Explorer / Files (the small "NO NAME" part), then press **Search for SD card** again. On
+  Windows in a virtual machine, connect a USB card reader to the virtual machine; a Mac's
+  built-in card slot usually can't be passed through.
+- **Windows offers to format or scan the card:** always **Cancel**.
+- **No map background:** check the internet connection, or try another map layer.
+- **The window is blank on Linux:** start it from a terminal with
+  `WEBKIT_DISABLE_COMPOSITING_MODE=1 dvr-viewer`.
+- **.mp4 isn't offered:** install ffmpeg (above) and restart DVR Viewer.
+- **Log file**, useful when reporting a problem:
+  - Mac: `~/Library/Caches/DVR Viewer/dvrviewer.log`
+  - Windows: `%LOCALAPPDATA%\DVR Viewer\dvrviewer.log`
+  - Linux: `~/.cache/DVR Viewer/dvrviewer.log`
+
+## Reporting a problem
+
+Open an [issue](../../issues) with your computer or phone and its system version, the
+DVR Viewer version (**DVR Viewer → About** on a Mac; the installer or **Settings → Apps**
+on Windows), what happened, and the log file. Please don't attach videos or the log if
+they show anything private.
+
+## Credits
+
+DVR Viewer uses:
+
+- [Wails](https://wails.io) for the desktop app window (MIT License)
+- [JMuxer](https://github.com/samirkumardas/jmuxer) for video playback (MIT License)
+- [Leaflet](https://leafletjs.com) for maps (BSD 2-Clause License)
+- Map data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors
+- Satellite imagery © Esri, Maxar, Earthstar Geographics and the GIS User Community
+- Aerial photos: [USGS The National Map](https://www.usgs.gov/programs/national-geospatial-program/national-map) (public domain)
+- [ffmpeg](https://ffmpeg.org), if you install it, for .mp4 and combined videos
+
+## License
+
+DVR Viewer is free for anyone to use for any purpose, and is in the public domain (see
+[LICENSE](LICENSE), the [Unlicense](https://unlicense.org)). It comes with **no warranty**:
+use it at your own risk. The components listed above keep their own licenses; their
+notices are included with each download.
