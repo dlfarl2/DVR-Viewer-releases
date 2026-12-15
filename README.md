@@ -148,17 +148,30 @@ To open a **card image** instead, use **Open card image file…** in the same di
 
 - Pick a day in the list on the left, then a recording. Recordings marked *no data* were
   listed by the DVR but have since been overwritten.
-- **Camera 1–4** show one camera; **All** shows all cameras side by side. Click a camera's
+- **Multi-view** (the default) shows the cameras together; **Camera 1–4** show one camera.
+  To leave some cameras out of Multi-view, untick them under **Cameras together** in
+  **Layout ▾**, next to Multi-view. Click a camera's
   label to switch to it alone at the same moment.
+- **Layout ▾** (or L) arranges the cameras the same ways as export: a grid, one camera large
+  with the others beside or below it, or picture in picture. When the map is on, each
+  layout comes with the map **beside** the cameras, as a **tile** among them, or (where it
+  fits) in the **corner** of the large camera. Click a small camera to make it the large one.
+  In full screen the map stays on screen. On a phone held upright (or any tall window) the
+  map beside goes below the video and only the layouts that suit a tall screen are offered;
+  upright and sideways each remember their own choice.
+- **Export starts from what you're watching** (cameras, layout, large camera and map), and
+  you can still change it there without changing the view. The map beside the video becomes
+  a column on the right of the exported picture.
 - **Settings → Cameras to show** hides cameras that aren't connected.
-- Full screen: the ⛶ button, double-click the video, or F.
+- **☰ Recordings** (or R) hides the list of recordings to give the video and map more room.
+- Full screen: the ⛶ button, double-click the video, or F. The map stays visible in full screen.
 - Keys: Space play/pause · ←/→ back/forward 10 s · ↑/↓ previous/next recording ·
-  1–4 camera · A all cameras · M sound · F full screen · G map · I/O mark start/end ·
+  1–4 camera · A Multi-view · L layout · R recordings list · M sound · F full screen · G map · I/O mark start/end ·
   S add to selection · E export.
 
 ### The map
 
-**Map** (or G) shows the recording's route, with an arrow at the vehicle's position that
+**Map** (or G) turns the map on and off; it shows the recording's route, with an arrow at the vehicle's position that
 follows playback. The speed appears next to the time on the video. **Open in Google Maps**
 shows the current spot there.
 
@@ -196,12 +209,17 @@ map, exports and exported file names.
    then **Export clip…** (E). Without marks, the whole recording is used. You can also type
    the start and end times in the dialog. A clip can run across several recordings, up to
    4 hours.
-2. Tick the cameras you want. Each camera becomes its own file.
-3. **Include audio** adds the DVR's microphone sound to each file.
-4. Choose the file type and press **Export**. When it's done, a Save dialog asks where to
-   put the file (a folder picker when there are several files).
+2. On the left, tick the cameras you want and whether to **Include audio** (the DVR's
+   microphone).
+3. On the right, choose what to **Add to the picture** (the date, time and speed, and the
+   map) and, with several cameras, **Separate files** or **Side by side in one video**.
+   The **Result** box shows what you'll get: original files copied as recorded, or a
+   re-encoded `.mp4` when anything is drawn in or the cameras are combined.
+4. The line next to **Export** sums it up, for example *2 files · 4:49 · .mov · original
+   quality*. Press **Export**. When it's done, a Save dialog asks where to put the file (a
+   folder picker when there are several files).
 
-The video is copied exactly as recorded (no quality loss), so a normal export is quick.
+Original files are copied exactly as recorded (no quality loss), so they're quick.
 
 ### Several clips joined into one video
 
@@ -217,23 +235,63 @@ The video is copied exactly as recorded (no quality loss), so a normal export is
 Clips are joined in time order, up to 4 hours in total, with sound and picture in step at
 every join.
 
-### All cameras in one video
+### Time, speed and map in the picture; cameras side by side
 
-Tick **Combine the chosen cameras into one video** to get one `.mp4` with the cameras in a
-grid, in sync. Options:
+- **Add to the picture → Date, time and speed** draws them in (using your clock correction
+  and mph/km/h setting).
+- **Map** draws the route and a moving arrow, using the map layer you chose. Where it
+  goes is part of the **Layout** (below).
+- With several cameras, **Separate files** gives each camera its own video, each with the
+  time, speed and map you chose; **Side by side in one video** puts them in one video, in
+  sync, in one of these layouts:
+  - **Grid** (or **Side by side** for two cameras): all the same size;
+  - **Stacked** (two cameras): one above the other;
+  - **Large + side**: one camera large, the others in a column on the right, and the date,
+    time and speed in a band underneath (1920×1080; without the date and time, a wider
+    1920×810 picture with no band);
+  - **Large + bottom**: one camera large, the others in a row underneath (1920×1440);
+  - **Picture in picture**: one camera full size, the others small along its bottom edge.
 
-- **Show the date/time and speed in the picture** (using your clock correction and mph/km/h
-  setting).
-- **Include the map**: the route and moving arrow as one cell of the grid, using the map
-  layer you chose.
+  Choose which camera is large with **Large camera**.
+- **Layout** shows a picture of each arrangement, the map's position included (blue: the
+  large camera, grey: the others, green: the map), and a sentence describes the chosen
+  one. With one camera, or separate files, the choice is **Map in corner** or **Map on
+  the right**; with **Large + side** and **Large + bottom**, the map can be one of the small
+  tiles or in the corner of the large camera. With every layout the map can also be a column
+  **on the right** of the whole picture, as when watching (four cameras 2×2, or one camera,
+  with the map on the right make a 1920×720 video).
 
-This re-encodes the video, so it takes longer than a normal export.
+This re-encodes the video, so it takes longer than a normal export. Choose its
+**Quality** and **Size**:
+
+| Quality | About | Use |
+|---|---|---|
+| High | 120 MB per minute at 1080p | keeping or editing |
+| Standard | 60 MB per minute at 1080p | most uses |
+| Small | 25 MB per minute at 1080p | email or messages |
+
+| Size | Picture |
+|---|---|
+| Full detail | each camera at its full 1080p, up to 3840×2160 (4K) for 3–4 cameras: larger files, slower to make, and some older phones and TVs can't play 4K |
+| 1080p | 1920×1080 (each camera smaller when there are several) |
+| 720p | 1280×720 |
+
+The dialog shows the expected file size before you export.
+
+### Smaller files
+
+A normal export copies the recorded video exactly: best quality, and the size the DVR
+recorded. To share a clip more easily, tick **Save space (re-encode)** (needs ffmpeg) and
+choose a **Quality** (High ≈ 80%, Standard ≈ half, Small ≈ a third of the normal size) and
+**Size** (original, or 720p for even smaller files). Re-encoding takes about as long as
+the clip, or longer, and loses some detail.
 
 ### File types and ffmpeg
 
 - **.mov** (QuickTime) is always available. It plays in QuickTime Player, VLC and Windows'
   Media Player, and opens in iMovie, Final Cut, Premiere, DaVinci Resolve and others.
-- **.mp4**, **chapter markers** and **all cameras in one video** need the free
+- **.mp4**, **chapter markers**, **all cameras in one video** and **re-encoding to save
+  space** need the free
   [ffmpeg](https://ffmpeg.org) tool. Install it, then restart DVR Viewer:
   - **Mac:** with [Homebrew](https://brew.sh): `brew install ffmpeg`
   - **Windows:** in PowerShell or Command Prompt: `winget install --id Gyan.FFmpeg -e`
