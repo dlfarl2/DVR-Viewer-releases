@@ -1,25 +1,5 @@
 Package: dvr-viewer
 Architecture: amd64
-Version: 1.2.0~alpha.1
-Priority: optional
-Section: video
-Maintainer: DVR Viewer <https://github.com/dlfarl2/DVR-Viewer-releases>
-Installed-Size: 11336
-Depends: libgtk-3-0 | libgtk-3-0t64, libwebkit2gtk-4.1-0, pkexec | policykit-1
-Recommends: ffmpeg
-Filename: pool/test/dvr-viewer_1.2.0~alpha.1_amd64.deb
-Size: 3655700
-MD5sum: 79523df1ab421c9bf6172951195bd900
-SHA1: f7d8bb129918d2f36f2ea226c1ef812c06271794
-SHA256: 95fcae5168ed0a92a0741aaf4d9099cd87b6660b6914a9b80c23db45d850b4e3
-SHA512: 065182580dd2ee92de5009e5a1a409f9502cbe276d1ac535cd5793f8081dff2bc14db64d4cacbb1a53ad26e3bed083addd26bc24388aae444998aba9db308721
-Homepage: https://github.com/dlfarl2/DVR-Viewer-releases
-Description: Viewer for Teswell DVR SD cards
- Plays the recordings on a Teswell vehicle DVR's SD card by date and time, camera by
- camera or side by side, with sound, GPS map and clip export. Read-only.
-
-Package: dvr-viewer
-Architecture: amd64
 Version: 1.2.0~alpha.2
 Priority: optional
 Section: video
@@ -53,6 +33,26 @@ MD5sum: 2c15dce6e3f30802a93b280f2c9142b8
 SHA1: 848bee969192d7d585ec76ee5480eae81206e90a
 SHA256: a9dd8533c8b2e1aa397f691f3b9c8ee53810c688f89251c56f22dc39cb2046c6
 SHA512: 7cb80e685660541b392e38ecaaa3990f57461628d553e94f6723f1f6012f354e5b74e5860e892de5ed7a6c6a5033491aa9579147e350169f4152941f84af8c15
+Homepage: https://github.com/dlfarl2/DVR-Viewer-releases
+Description: Viewer for Teswell DVR SD cards
+ Plays the recordings on a Teswell vehicle DVR's SD card by date and time, camera by
+ camera or side by side, with sound, GPS map and clip export. Read-only.
+
+Package: dvr-viewer
+Architecture: amd64
+Version: 1.2.0~beta.2
+Priority: optional
+Section: video
+Maintainer: DVR Viewer <https://github.com/dlfarl2/DVR-Viewer-releases>
+Installed-Size: 11460
+Depends: libgtk-3-0 | libgtk-3-0t64, libwebkit2gtk-4.1-0, pkexec | policykit-1
+Recommends: ffmpeg
+Filename: pool/test/dvr-viewer_1.2.0~beta.2_amd64.deb
+Size: 3697256
+MD5sum: c40fc6219b6ecc982b0f2cf2bea6ab06
+SHA1: d1367d1ecc7b1be0af05f9412472704e274ba934
+SHA256: 3e101be4ae384338267938e5567f1ecb91fb4c28c7b17c953c48994e844bf461
+SHA512: a9a13f603d4dcbf92020659965eca9f91afd6dd168f9302385cce3ab946a446e8dd327d98f9f1cb47011984ab1d3bbadd80529ba2afcdb633688affef88a050a
 Homepage: https://github.com/dlfarl2/DVR-Viewer-releases
 Description: Viewer for Teswell DVR SD cards
  Plays the recordings on a Teswell vehicle DVR's SD card by date and time, camera by
