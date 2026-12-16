@@ -26,7 +26,10 @@ exported as ordinary video files.
 
 ## What it does
 
-- Lists the recordings on the card by day and time, newest first, with their length.
+- Lists the recordings on the card by day, newest first, grouped into **drives** (from
+  setting off to switching off), or shows them on a **calendar**.
+- **Search:** find when the vehicle was at a place (an address, a business, a town or a
+  road), or list its drives, stops, or times above a speed, by date and time of day.
 - Plays each camera on its own, or all cameras side by side in sync, with the recorded
   date and time on screen.
 - Plays the sound recorded by the DVR's microphone.
@@ -146,8 +149,13 @@ To open a **card image** instead, use **Open card image file…** in the same di
 
 ### Watching
 
-- Pick a day in the list on the left, then a recording. Recordings marked *no data* were
-  listed by the DVR but have since been overwritten.
+- The panel on the left has three tabs. **List** shows each day's drives (back-to-back
+  recordings); click a drive to play it from the start, or its arrow to see its recordings.
+  **Calendar** shows a month at a time, days shaded by how much driving they had; click a
+  day for its drives and a 24-hour strip (click the strip to play from that moment).
+  **Search** is described [below](#searching). DVR Viewer remembers List or Calendar.
+- Recordings marked *no data* were listed by the DVR but have since been recorded over;
+  playback skips them.
 - **Multi-view** (the default) shows the cameras together; **Camera 1–4** show one camera.
   To leave some cameras out of Multi-view, untick them under **Cameras together** in
   **Layout ▾**, next to Multi-view. Click a camera's
@@ -163,11 +171,12 @@ To open a **card image** instead, use **Open card image file…** in the same di
   you can still change it there without changing the view. The map beside the video becomes
   a column on the right of the exported picture.
 - **Settings → Cameras to show** hides cameras that aren't connected.
-- **☰ Recordings** (or R) hides the list of recordings to give the video and map more room.
+- **☰ Recordings** (or R) hides the panel on the left to give the video and map more room.
 - Full screen: the ⛶ button, double-click the video, or F. The map stays visible in full screen.
 - Keys: Space play/pause · ←/→ back/forward 10 s · ↑/↓ previous/next recording ·
-  1–4 camera · A Multi-view · L layout · R recordings list · M sound · F full screen · G map · I/O mark start/end ·
-  S add to selection · E export.
+  1–4 camera · A Multi-view · L layout · R recordings panel · M sound · F full screen ·
+  G map · I/O mark start/end · S add to selection · E export · / search · ? all shortcuts
+  (also under **Help → Keyboard Shortcuts** in the desktop apps).
 
 ### The map
 
@@ -184,14 +193,37 @@ The layer button at the top right of the map (or **Settings → Map**) switches 
 - **Custom** tile address, for another map service
 
 The map background needs an internet connection; without one, the route is drawn on a
-plain background. Everything else works offline. **Settings → Language and units** also
-switches speeds between mph and km/h.
+plain background. Everything else works offline, apart from looking up place names in
+[Search](#searching). **Settings → Language and units** also switches between miles and mph and
+kilometres and km/h; the default follows your device's region.
+
+### Searching
+
+The **Search** tab (or the / key):
+
+- **A place:** type an address, a business, a kind of place ("gas station"), a town, a ZIP
+  code or a road, and press Enter. If several places match, each is listed with how often
+  the vehicle was there. A town or other area finds every time the vehicle was inside it;
+  a road, every time it drove along or crossed it. Names are looked up with
+  [OpenStreetMap](https://www.openstreetmap.org/copyright)'s search, so this needs an internet
+  connection.
+- **Pick on map:** click a spot on the vehicle's routes (works offline).
+- **No place:** pressing Search lists the drives, narrowed by the filters.
+- **Within** sets how close counts (300 ft / 100 m by default). **Filters** narrow it down by
+  dates, time of day, only where it stopped (with no place: the stops of a minute or more),
+  or speed over a value (with no place: every time it went faster).
+- Click a result to play it from 10 seconds before arrival; the visit is marked in orange on
+  the progress bar and the map. **Clear** (or emptying the box) clears the results.
+
+The first search on a card reads the GPS positions of all its recordings in the background
+(a few minutes for a large card); everything else keeps working meanwhile. What it read is
+saved on your device so later searches are instant; **Settings → Place search** removes it.
 
 ### Language
 
-DVR Viewer is available in English, Spanish, French, German, Portuguese (Brazil), Chinese
-(Simplified and Traditional) and Japanese. It uses your device's language when it's one of
-these, and English otherwise. To choose another, open **Settings → Language and units**;
+DVR Viewer is available in English, Spanish, French, German, Portuguese (Brazil), Russian,
+Chinese (Simplified and Traditional) and Japanese. It uses your device's language when it's
+one of these, and English otherwise. To choose another, open **Settings → Language and units**;
 the change is immediate. Dates follow the language too.
 
 The translations other than English haven't all been checked by native speakers yet. If you
@@ -352,6 +384,9 @@ DVR Viewer runs entirely on your device. It doesn't collect, upload or share you
 recordings or anything else. It connects to the internet only to:
 
 - load map backgrounds from the map service you chose (OpenStreetMap, Esri or USGS);
+- look up place names you type in Search, with OpenStreetMap's search and map data services
+  (the words you type and the rough area the vehicle drove in are sent, never the route or
+  the recordings);
 - check this page for updates (if turned on).
 
 The viewer inside the app is only reachable from your own computer.
@@ -375,8 +410,8 @@ The viewer inside the app is only reachable from your own computer.
 ## Reporting a problem
 
 Open an [issue](../../issues) with your computer or phone and its system version, the
-DVR Viewer version (**DVR Viewer → About** on a Mac; the installer or **Settings → Apps**
-on Windows), what happened, and the log file. Please don't attach videos or the log if
+DVR Viewer version (**DVR Viewer → About** on a Mac, **Help → About DVR Viewer** on
+Windows and Linux, or **Settings → Updates**), what happened, and the log file. Please don't attach videos or the log if
 they show anything private.
 
 ## Credits
@@ -386,6 +421,7 @@ DVR Viewer uses:
 - [Wails](https://wails.io) for the desktop app window (MIT License)
 - [JMuxer](https://github.com/samirkumardas/jmuxer) for video playback (MIT License)
 - [Leaflet](https://leafletjs.com) for maps (BSD 2-Clause License)
+- [OpenStreetMap](https://www.openstreetmap.org/copyright) place names and road data for Search, via its Nominatim and Overpass services (© OpenStreetMap contributors, Open Database License)
 - [Noto Sans](https://github.com/google/fonts) Chinese and Japanese fonts, cut down to the characters DVR Viewer uses (SIL Open Font License)
 - Map data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors
 - Satellite imagery © Esri, Maxar, Earthstar Geographics and the GIS User Community
