@@ -184,8 +184,19 @@ The layer button at the top right of the map (or **Settings → Map**) switches 
 - **Custom** tile address, for another map service
 
 The map background needs an internet connection; without one, the route is drawn on a
-plain background. Everything else works offline. **Settings** also switches speeds between
-mph and km/h.
+plain background. Everything else works offline. **Settings → Language and units** also
+switches speeds between mph and km/h.
+
+### Language
+
+DVR Viewer is available in English, Spanish, French, German, Portuguese (Brazil), Chinese
+(Simplified and Traditional) and Japanese. It uses your device's language when it's one of
+these, and English otherwise. To choose another, open **Settings → Language and units**;
+the change is immediate. Dates follow the language too.
+
+The translations other than English haven't all been checked by native speakers yet. If you
+spot a mistake, please [report it](#reporting-a-problem). Text drawn into exported videos
+(date, time and speed) and exported file names stay the same in every language.
 
 ### Correcting the DVR's clock
 
@@ -375,6 +386,7 @@ DVR Viewer uses:
 - [Wails](https://wails.io) for the desktop app window (MIT License)
 - [JMuxer](https://github.com/samirkumardas/jmuxer) for video playback (MIT License)
 - [Leaflet](https://leafletjs.com) for maps (BSD 2-Clause License)
+- [Noto Sans](https://github.com/google/fonts) Chinese and Japanese fonts, cut down to the characters DVR Viewer uses (SIL Open Font License)
 - Map data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors
 - Satellite imagery © Esri, Maxar, Earthstar Geographics and the GIS User Community
 - Aerial photos: [USGS The National Map](https://www.usgs.gov/programs/national-geospatial-program/national-map) (public domain)
