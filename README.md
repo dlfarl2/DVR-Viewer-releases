@@ -149,11 +149,12 @@ To open a **card image** instead, use **Open card image file…** in the same di
 
 ### Watching
 
-- The panel on the left has three tabs. **List** shows each day's drives (back-to-back
-  recordings); click a drive to play it from the start, or its arrow to see its recordings.
-  **Calendar** shows a month at a time, days shaded by how much driving they had; click a
-  day for its drives and a 24-hour strip (click the strip to play from that moment).
-  **Search** is described [below](#searching). DVR Viewer remembers List or Calendar.
+- The panel on the left has two tabs. **Calendar** shows a month at a time, days shaded
+  by how much driving they had, opening on the latest day. Click a day for a 24-hour
+  strip and the day's drives (back-to-back recordings). Each block on the strip is a
+  drive; the one playing is orange. Click a block to play from that moment, a drive to
+  play it from the start, or a drive's arrow to see its recordings. **Search** is
+  described [below](#searching).
 - Recordings marked *no data* were listed by the DVR but have since been recorded over;
   playback skips them.
 - **Multi-view** (the default) shows the cameras together; **Camera 1–4** show one camera.
@@ -241,7 +242,7 @@ Times are shown as the DVR's clock recorded them. Many DVRs keep their clock in 
   DVR Viewer work it out: open a recording, and when you know the real time at that moment
   (for example from a clock visible in the video), type it in and press **Set**.
 
-The corrected times are used everywhere: the recording list, the clock on the video, the
+The corrected times are used everywhere: the calendar, the clock on the video, the
 map, exports and exported file names.
 
 ## Exporting video
@@ -266,12 +267,12 @@ Original files are copied exactly as recorded (no quality loss), so they're quic
 
 ### Several clips joined into one video
 
-1. Click **Select** above the recording list (or Ctrl/⌘-click a recording) and tick the
-   recordings you want. Shift-click selects a range; the box next to a day selects the
-   whole day.
+1. Click **Select** above the calendar (or Ctrl/⌘-click a recording) and tick the
+   recordings you want, on as many days as you like. Shift-click selects a range; the boxes
+   next to a day and a drive select the whole day or drive.
 2. To add just part of a recording: while it plays, **Mark start** / **Mark end**, then
    **+ Add to selection** (S).
-3. Press **Export…** in the bar under the list. The dialog lists the clips in time order;
+3. Press **Export…** in the bar under the calendar. The dialog lists the clips in time order;
    remove any you don't want with ×. **Add a chapter marker for each clip** lets QuickTime
    and VLC jump between them.
 
